@@ -1,0 +1,22 @@
+body {  
+   text-align:center;
+   background-color:palevioletred;
+   font-family: "Arial",sans-serif;
+}
+h1{
+    color: red;
+}
+button{
+    padding: 10px;
+    font-size: 18px;
+    background-color:blue ;
+    color: aqua;
+    cursor: pointer;
+}
+button:hover{
+    background-color: coral;
+}
+.result{
+    margin-top: 20px;
+    font-size: 20px;
+}
